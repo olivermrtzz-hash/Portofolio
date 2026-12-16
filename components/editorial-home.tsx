@@ -173,7 +173,7 @@ export function EditorialHome() {
         <div className="hero-inner">
           <div className="hero-copy">
             <p className="hero-badge">Software Engineering & QA</p>
-            <h1 className="hero-title" id="hero-title">What I&apos;ve Built & <span>Engineered.</span></h1>
+            <h1 className="hero-title" id="hero-title"><span className="hero-title-main">What I&apos;ve Built</span> & <span>Engineered.</span></h1>
             <p className="hero-description">
               I&apos;m a BINUS student developing mobile and web applications, learning through team projects, research, and QA experience.
             </p>
