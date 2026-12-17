@@ -16,7 +16,7 @@ const profile = {
   university: "Bina Nusantara University",
   location: "Jakarta, Indonesia",
   focus: "Mobile & Web Development",
-  image: "/mukagwe.jpeg",
+  image: "/mukagwe2.jpeg",
   descriptions: [
     "Aku adalah mahasiswa yang suka bikin aplikasi, mulai dari mobile, frontend, backend. Aku senang belajar hal baru dan ngerjain proyek bareng teman. Selain ngoding, aku juga punya pengalaman di riset, QA, public speaking, dan customer service. Harapan ku untuk bisa bekerja bersama perusahaan demi mendapat pengalaman baru",
   ],
