@@ -189,14 +189,14 @@ export function EditorialHome() {
 
           <figure className="hero-portrait-card">
             <div className="hero-portrait">
-              <Image
+              <img
                 src="/mukagwe2.jpeg"
                 alt="Portrait of Oliver Martinez"
                 width={1201}
                 height={1600}
                 loading="eager"
-                fetchPriority="high"
-                sizes="(max-width: 900px) 100vw, 34vw"
+                decoding="async"
+                style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
             </div>
             <figcaption className="hero-portrait-caption">

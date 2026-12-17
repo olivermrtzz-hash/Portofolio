@@ -1,4 +1,3 @@
-import Image from "next/image"
 import { Briefcase, GraduationCap, Monitor, Search } from "lucide-react"
 import { EditorialPageFrame } from "@/components/editorial-page-frame"
 
@@ -33,12 +32,14 @@ export default function EditorialAboutPage() {
         </article>
 
         <figure className="about-photo-card">
-          <Image
+          <img
             src="/mukagwe2.jpeg"
             alt="Foto profil Oliver Martinez"
             width={640}
             height={800}
-            sizes="(max-width: 767px) 100vw, 34vw"
+            loading="eager"
+            decoding="async"
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
         </figure>
 

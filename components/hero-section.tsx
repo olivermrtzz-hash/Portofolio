@@ -50,14 +50,11 @@ export function HeroSection() {
             <div className="relative border-[4px] border-[#e60012]">
               <div className="relative aspect-[4/5] overflow-hidden bg-[#d8d8d6]">
 
-                <Image
+                <img
                   src="/mukagwe2.jpeg"
                   alt="Oliver Martinez's profile photo"
-                  fill
-                  loading="eager"
-                  fetchPriority="high"
-                  sizes="(max-width: 640px) 25vw, 24vw"
-                  className="object-cover object-center"
+                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                  decoding="async"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-white/10" />
