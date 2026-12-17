@@ -190,7 +190,7 @@ export function EditorialHome() {
           <figure className="hero-portrait-card">
             <div className="hero-portrait">
               <img
-                src="/mukagwe2.jpeg"
+                src="/mukagwe.jpeg"
                 alt="Portrait of Oliver Martinez"
                 width={1201}
                 height={1600}

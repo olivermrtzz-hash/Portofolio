@@ -33,7 +33,7 @@ export default function EditorialAboutPage() {
 
         <figure className="about-photo-card">
           <img
-            src="/mukagwe2.jpeg"
+            src="/mukagwe.jpeg"
             alt="Foto profil Oliver Martinez"
             width={640}
             height={800}

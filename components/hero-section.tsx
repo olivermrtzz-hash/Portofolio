@@ -51,7 +51,7 @@ export function HeroSection() {
               <div className="relative aspect-[4/5] overflow-hidden bg-[#d8d8d6]">
 
                 <img
-                  src="/mukagwe2.jpeg"
+                  src="/mukagwe.jpeg"
                   alt="Oliver Martinez's profile photo"
                   style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   decoding="async"
